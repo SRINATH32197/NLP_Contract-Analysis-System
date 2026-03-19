@@ -1,0 +1,69 @@
+# ===== Core Framework =====
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# ===== Database =====
+sqlalchemy==2.0.23
+alembic==1.13.0
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# ===== Async Task Queue =====
+celery==5.3.6
+redis==5.0.1
+flower==2.0.1
+
+# ===== OCR & Document Parsing =====
+pdfplumber==0.10.3
+pymupdf==1.23.8
+pytesseract==0.3.10
+Pillow==10.1.0
+python-docx==1.1.0
+
+# ===== NLP & ML =====
+transformers==4.36.0
+torch==2.1.2
+tokenizers==0.15.0
+datasets==2.16.0
+accelerate==0.25.0
+evaluate==0.4.1
+seqeval==1.2.2
+
+# ===== spaCy =====
+spacy==3.7.2
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+
+# ===== Vector Search =====
+faiss-cpu==1.7.4
+sentence-transformers==2.3.0
+numpy==1.26.3
+
+# ===== MLOps =====
+mlflow==2.9.2
+scikit-learn==1.4.0
+
+# ===== Utilities =====
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+httpx==0.26.0
+aiofiles==23.2.1
+python-dateutil==2.8.2
+tqdm==4.66.1
+loguru==0.7.2
+tenacity==8.2.3
+
+# ===== Testing =====
+pytest==7.4.4
+pytest-asyncio==0.23.2
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# ===== Code Quality =====
+black==23.12.1
+isort==5.13.2
+flake8==7.0.0
+mypy==1.8.0
+pre-commit==3.6.0
